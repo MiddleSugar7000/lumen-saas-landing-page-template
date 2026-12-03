@@ -257,6 +257,7 @@ section{position:relative}
 .regions li em::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
 
 /* uptime ring */
+/* Radial uptime gauge: stroke-dashoffset animates from 440 to 2 when .in enters viewport */
 .ring-wrap{flex:1;display:grid;place-items:center;padding:12px}
 .ring{position:relative;width:170px;height:170px}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
