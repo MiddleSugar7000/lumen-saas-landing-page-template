@@ -598,6 +598,7 @@ section{position:relative}
   .term{inset:16px;font-size:11.5px}
   .trace{grid-template-columns:84px 1fr}
 }
+/* Global accessibility override: collapses all CSS animations/transitions and disables film grain */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .grain{display:none}
