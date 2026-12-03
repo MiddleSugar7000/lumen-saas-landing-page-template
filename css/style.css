@@ -542,6 +542,7 @@ section{position:relative}
 .js [data-hero-fade]{opacity:0}
 
 /* ============ Responsive ============ */
+/* Tablet breakpoint: hides desktop nav links, simplifies console sidebar and floating badges */
 @media (max-width:1080px){
   .nav-links{display:none}
   .hero-copy{max-width:100%}
