@@ -297,6 +297,7 @@ section{position:relative}
 .bars-meta b{color:var(--fg);font-weight:500}
 
 /* toggles */
+/* Interactive switch controls with spring-eased thumb translation and accent active state */
 .toggles{flex:1;display:grid;align-content:center;gap:4px;padding:10px 16px}
 .tg{display:flex;justify-content:space-between;align-items:center;padding:11px 0;font-size:14px;color:var(--fg-80)}
 .tg+.tg{border-top:1px solid var(--line)}
