@@ -275,6 +275,7 @@ section{position:relative}
 .router .hub rect{fill:#1d1410;stroke:rgb(255 106 43/.55)}
 .router .hub text{fill:#fff}
 .router path.wire{stroke:rgb(255 255 255/.14);fill:none;stroke-dasharray:3 4}
+/* Motion-path packet simulation: drives SVG data dot along quadratic Bezier wire */
 .dot-travel{offset-rotate:0deg;animation:travel 2.6s cubic-bezier(.5,0,.5,1) infinite}
 @keyframes travel{from{offset-distance:0%}to{offset-distance:100%}}
 
