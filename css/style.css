@@ -487,6 +487,7 @@ section{position:relative}
 .qa .pm::after{transform:rotate(90deg)}
 .qa.open .pm{background:var(--accent);border-color:var(--accent);transform:rotate(180deg)}
 .qa.open .pm::after{transform:rotate(0)}
+/* Fractional grid-row transition animates accordion height smoothly without fixed max-height */
 .qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
 .qa.open .ans{grid-template-rows:1fr}
 .qa .ans>div{overflow:hidden}
