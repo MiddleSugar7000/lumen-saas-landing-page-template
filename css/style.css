@@ -324,6 +324,7 @@ section{position:relative}
 .console{padding:clamp(100px,12vw,170px) 0 clamp(120px,14vw,200px);overflow:hidden}
 .console::before{content:"";position:absolute;left:50%;top:38%;width:min(1100px,90vw);height:520px;translate:-50% 0;pointer-events:none;
   background:radial-gradient(closest-side,rgb(255 106 43/.16),transparent);filter:blur(40px)}
+/* 1600px perspective depth enables subtle 3D pitch rotation without edge distortion */
 .mock-stage{position:relative;perspective:1600px;margin-top:20px}
 .mock{position:relative;border-radius:16px;overflow:hidden;background:#0a0c11;transform-origin:50% 0%;
   border:1px solid rgb(255 255 255/.1);
