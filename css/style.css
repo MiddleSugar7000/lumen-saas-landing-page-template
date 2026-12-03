@@ -395,6 +395,7 @@ section{position:relative}
 .stat-grid p{color:var(--fg-60);font-size:14.5px;max-width:24ch}
 
 /* ============ Steps (stacking cards) ============ */
+/* Sticky card deck: incremented top offsets (110/128/146px) expose preceding headers */
 .steps{padding:clamp(120px,14vw,190px) 0 clamp(80px,10vw,140px)}
 .stack{display:grid;gap:28px}
 .stack-card{position:sticky;top:110px;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,4vw,64px);align-items:center;
