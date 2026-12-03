@@ -431,6 +431,7 @@ section{position:relative}
 .obsv .summary b{color:var(--fg);font-weight:500}
 
 /* ============ Voices ============ */
+/* Three-column vertical marquee with staggered speeds (46s/54s/40s) and center-column reversal */
 .voices{padding:clamp(110px,13vw,180px) 0;overflow:hidden}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;height:760px;overflow:hidden;
   mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
