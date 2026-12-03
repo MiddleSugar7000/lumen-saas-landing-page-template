@@ -384,6 +384,7 @@ section{position:relative}
 
 /* ============ Stats ============ */
 .stats{padding:clamp(90px,10vw,140px) 0;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* Decorative oversized backdrop numeral with vertical alpha fade and pointer-events bypass */
 .giant{position:absolute;left:50%;top:50%;translate:-50% -50%;font-size:clamp(200px,34vw,520px);font-weight:600;letter-spacing:-.07em;line-height:.8;white-space:nowrap;pointer-events:none;
   background:linear-gradient(180deg,rgb(255 255 255/.06),transparent 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat-grid{position:relative;display:grid;grid-template-columns:repeat(4,1fr)}
