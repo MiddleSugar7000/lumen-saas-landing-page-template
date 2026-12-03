@@ -468,6 +468,7 @@ section{position:relative}
 .plan li{display:flex;gap:10px;align-items:flex-start}
 .plan li svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--fg-50)}
 .plan .btn{margin-top:auto;width:100%}
+/* Dual-layer background-clip isolates glowing accent gradient strictly to the 1px border ring */
 .plan.featured{background:linear-gradient(var(--bg-2),var(--bg-2)) padding-box,linear-gradient(170deg,rgb(255 140 80/.85),rgb(255 106 43/.1) 45%,rgb(255 255 255/.06)) border-box;
   border:1px solid transparent;box-shadow:0 40px 100px -40px rgb(255 106 43/.55);translate:0 -14px}
 .plan.featured::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
