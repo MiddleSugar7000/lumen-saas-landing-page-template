@@ -282,6 +282,7 @@ section{position:relative}
 /* code */
 .code{flex:1;padding:16px 16px 18px;font:400 12.5px/1.75 var(--mono);color:var(--fg-60);white-space:pre;overflow:hidden}
 .code .k{color:var(--accent-2)}.code .s{color:#c9d3ff}.code .c{color:var(--fg-30)}.code .g{color:var(--ok)}
+/* Discrete step-function blink simulates hardware terminal phosphor cursor */
 .caret{display:inline-block;width:7px;height:14px;background:var(--accent);vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 
