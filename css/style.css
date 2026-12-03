@@ -287,6 +287,7 @@ section{position:relative}
 @keyframes blink{50%{opacity:0}}
 
 /* autoscale bars */
+/* Floor-anchored flex column bars scale vertically via staggered --d delays */
 .bars{flex:1;display:flex;align-items:flex-end;gap:5px;padding:18px 16px 14px;min-height:170px}
 .bars i{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,rgb(255 255 255/.22),rgb(255 255 255/.06));height:var(--h);
   transform-origin:bottom;animation:bar 3.2s var(--ease) infinite alternate;animation-delay:var(--d)}
