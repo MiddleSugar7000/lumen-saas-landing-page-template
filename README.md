@@ -47,6 +47,7 @@ Use it for an AI product, API, dev tool, cloud platform, B2B SaaS, startup launc
 
 ## Preview
 
+<!-- Interactive showcase linking to live GitHub Pages deployment -->
 <a href="https://middlesugar7000.github.io/lumen-saas-landing-page-template/">
   <img src=".github/assets/showcase.svg" alt="Screenshots of the Lumen SaaS landing page template: hero with liquid chrome core, pinned particle globe, bento grid with live mini UIs, console dashboard mockup" width="100%">
 </a>
