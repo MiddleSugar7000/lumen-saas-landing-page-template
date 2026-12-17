@@ -121,6 +121,7 @@ HTML5 · CSS (custom properties) · JavaScript (ES modules) · [Three.js](https:
 
 ## FAQ
 
+<!-- Licensing, static hosting, promo badge removal, and adaptive GPU throttling details -->
 **Is this SaaS landing page template really free?**
 Yes. Lumen is released under the MIT license, so you can use it in personal and commercial projects, modify it and ship it. Keeping the license notice is the only requirement.
 
