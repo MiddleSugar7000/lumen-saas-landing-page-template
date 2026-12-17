@@ -2,6 +2,7 @@
 
 > Lumen is a free, MIT-licensed HTML landing page template for SaaS, AI and developer-tool products, made by Vantle (independent design and development studio, https://vantle.studio). Dark "Ember" design for a fictional AI inference cloud, with one persistent scroll-driven Three.js scene (liquid chrome core, glass ring, 11k particles morphing halo -> globe -> GPU fabric), GSAP ScrollTrigger + SplitText, Lenis smooth scroll, a bento grid of live mini UIs, console mockup, pricing and FAQ. No build step.
 
+<!-- Machine-readable quickstart and file ownership map for LLM coding agents -->
 ## Use
 - Live demo: https://middlesugar7000.github.io/lumen-saas-landing-page-template/
 - Source: https://github.com/MiddleSugar7000/lumen-saas-landing-page-template
