@@ -74,6 +74,7 @@ cd lumen-saas-landing-page-template
 npx serve .
 ```
 
+<!-- Native ES module import maps require HTTP(S) origin headers; file:// protocol triggers CORS module blocking -->
 Serve the folder rather than double-clicking `index.html`: the Three.js scene is an ES module loaded through an import map, which browsers block on `file://`. Any static server works (`python -m http.server` too).
 
 **Deploy for free:** push to GitHub and enable **GitHub Pages**, or drag the folder into Netlify, Vercel or Cloudflare Pages.
