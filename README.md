@@ -81,6 +81,7 @@ Serve the folder rather than double-clicking `index.html`: the Three.js scene is
 
 ## Customize it
 
+<!-- Token-driven customization map separating CSS theme variables, 3D scene uniforms, and DOM copy -->
 | What | Where |
 | --- | --- |
 | Colors, radii, easing | CSS variables on `:root` in `css/style.css` (`--bg-0`, `--accent`, `--r-lg`…) |
