@@ -94,6 +94,7 @@ Serve the folder rather than double-clicking `index.html`: the Three.js scene is
 
 ## Page sections
 
+<!-- 13-section narrative cadence alternating WebGL backdrop bands with solid dark surface tiers -->
 1. **Hero** with the liquid chrome core, word-by-word headline and live telemetry strip
 2. **Logo marquee** with masked edges
 3. **Statement** that fills in as you scroll
