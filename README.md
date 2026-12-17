@@ -54,6 +54,7 @@ Use it for an AI product, API, dev tool, cloud platform, B2B SaaS, startup launc
 
 ## Features
 
+<!-- Architectural highlights: persistent WebGL morphing, GSAP/Lenis choreography, and live HTML/SVG telemetry -->
 <img src=".github/assets/features.svg" alt="Template features: scroll-driven WebGL scene, GSAP and Lenis motion, live mini UIs, adaptive quality, no build step" width="100%">
 
 - **One scroll-driven 3D scene.** A procedural Three.js world (no model files): liquid chrome core, fresnel glass ring, chrome orbits and a particle field that morphs halo → globe → GPU fabric in a pinned story section, then returns as a rising "sun" behind the final CTA.
