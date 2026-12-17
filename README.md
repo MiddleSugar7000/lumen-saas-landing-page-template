@@ -111,6 +111,7 @@ Serve the folder rather than double-clicking `index.html`: the Three.js scene is
 
 ## Performance
 
+<!-- GPU budget guardrails: 2.1M pixel cap, half-res bloom pyramid, Fresnel approximation, and offscreen pause -->
 The 3D scene renders at most ~2.1M pixels per frame (≈1080p), whatever the display. On a 1440p monitor with Windows scaling, the native resolution would be 6–8M pixels. Bloom runs at half resolution, the glass ring uses a cheap fresnel shader instead of a transmission pass, and the scene pauses whenever no 3D section is on screen. If frames still run long, resolution drops step by step and then bloom switches off. Under `prefers-reduced-motion` the camera stays calm and every scroll animation is disabled.
 
 ## Tech stack
