@@ -545,6 +545,7 @@ section{position:relative}
 .promo-x{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:var(--fg-50);transition:color .2s,background .2s}
 .promo-x:hover{color:var(--fg);background:rgb(255 255 255/.06)}
 .promo-x svg{width:13px;height:13px}
+/* Compact phone breakpoint: full-width hero CTAs and tightened card/table padding */
 @media (max-width:560px){.promo{left:12px;right:12px;bottom:12px;justify-content:space-between}.promo-txt{font-size:12px}}
 
 /* ============ Reveal defaults (JS adds motion) ============ */
