@@ -94,6 +94,7 @@
     latArea.setAttribute('d', `${d} L${w},${h} L0,${h} Z`);
   };
   drawLat();
+  // Mean-reverting random walk keeps simulated p50 latency bounded between 30ms and 48ms
   setInterval(() => {
     const last = latPts[latPts.length - 1];
     latPts.shift();
