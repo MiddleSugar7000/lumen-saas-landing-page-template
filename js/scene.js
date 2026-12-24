@@ -33,6 +33,7 @@ const targetDpr = () => {
 renderer.setPixelRatio(targetDpr());
 renderer.setSize(innerWidth, innerHeight, false);
 renderer.setClearColor(BG, 1);
+// ACES Filmic tone mapping compresses HDR bloom highlights without clipping whites
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.05;
 
