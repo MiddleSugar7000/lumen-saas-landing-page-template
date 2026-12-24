@@ -502,6 +502,7 @@ section{position:relative}
 
 /* ============ CTA ============ */
 .cta{overflow:hidden;min-height:118svh;display:flex;align-items:flex-start;justify-content:center;text-align:center;padding:clamp(120px,16vh,200px) 0 0}
+/* Bottom-anchored radial ember horizon glow illuminating the rising 3D core */
 .cta::before{content:"";position:absolute;left:50%;bottom:-10%;width:min(1400px,140vw);height:60%;translate:-50% 0;pointer-events:none;
   background:radial-gradient(closest-side,rgb(255 106 43/.18),transparent)}
 .cta-inner{position:relative;z-index:2;display:grid;justify-items:center;gap:26px}
