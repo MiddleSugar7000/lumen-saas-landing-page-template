@@ -529,5 +529,6 @@ window.LUMEN.intro = () => {
   requestAnimationFrame(step);
 };
 frame();
+// Signal CSS opacity fade-in (.gl-ready) and notify main.js to trigger core intro ramp
 document.documentElement.classList.add('gl-ready');
 window.dispatchEvent(new Event('lumen:ready'));
