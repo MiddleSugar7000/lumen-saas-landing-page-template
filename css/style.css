@@ -488,6 +488,7 @@ section{position:relative}
 .qa{border-bottom:1px solid var(--line)}
 .qa:first-child{border-top:1px solid var(--line)}
 .qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;text-align:left;font-size:clamp(17px,1.5vw,20px);font-weight:500;letter-spacing:-.02em}
+/* Animated plus-to-minus FAQ icon rotating 180deg and collapsing vertical bar on open */
 .qa .pm{position:relative;width:28px;height:28px;flex:none;border-radius:50%;border:1px solid var(--line-2);transition:background .3s,border-color .3s,transform .5s var(--ease)}
 .qa .pm::before,.qa .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:var(--fg);translate:-50% -50%;transition:transform .4s var(--ease)}
 .qa .pm::after{transform:rotate(90deg)}
