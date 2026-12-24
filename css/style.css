@@ -441,6 +441,7 @@ section{position:relative}
 .col-track{display:flex;flex-direction:column;gap:16px;animation:vmarq var(--dur,46s) linear infinite}
 .col:nth-child(2) .col-track{animation-direction:reverse;--dur:54s}
 .col:nth-child(3) .col-track{--dur:40s}
+/* Pause vertical testimonial marquee on hover for comfortable reading */
 .cols:hover .col-track{animation-play-state:paused}
 @keyframes vmarq{to{transform:translateY(calc(-50% - 8px))}}
 .quote{padding:26px;border-radius:var(--r-lg);background:radial-gradient(120% 80% at 0% 0%,rgb(255 255 255/.04),transparent 50%),var(--bg-2);border:1px solid var(--line)}
