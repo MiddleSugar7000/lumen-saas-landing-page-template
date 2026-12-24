@@ -339,6 +339,7 @@
   });
 
   /* ---------- One-shot "in view" classes (ring, meter, terminal) ---------- */
+  // Unobserve immediately after adding .in so SVG ring, spend bar, and terminal animate once
   const inIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); inIO.unobserve(e.target); } }), { threshold: 0.35 });
   $$('.cell, #term').forEach((el) => inIO.observe(el));
   $$('#term .ln').forEach((l, i) => l.style.transitionDelay = (0.3 + i * 0.45) + 's');
