@@ -6,6 +6,7 @@
   // Lightweight DOM query helpers returning single element or spread NodeList array
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  // Bridge helpers writing scroll-progress state into window.LUMEN.S for scene.js
   const GL = () => window.LUMEN && window.LUMEN.S;
   const setS = (k, v) => { const S = GL(); if (S) S[k] = v; };
 
