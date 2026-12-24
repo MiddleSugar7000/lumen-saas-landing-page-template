@@ -562,6 +562,7 @@ section{position:relative}
   .mock-side{display:none}
   .float{display:none}
 }
+/* Mobile/portrait breakpoint: stacks morph stages, bento cells, pricing tiers, and footer */
 @media (max-width:900px){
   .nav-cta .link{display:none}
   .hero{justify-content:flex-end;padding-top:46svh}
