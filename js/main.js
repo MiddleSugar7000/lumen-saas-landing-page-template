@@ -168,6 +168,7 @@
   };
   // returns `line` markup truncated to n visible characters
   // HTML-aware substring slicer: preserves unopened or unclosed inline span elements during incremental typing
+  // Also treats HTML entities (&amp;, &lt;) as single visible glyphs
   function colorize(html, n) {
     let out = '', count = 0, i = 0;
     while (i < html.length && count < n) {
