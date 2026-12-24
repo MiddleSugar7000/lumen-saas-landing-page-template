@@ -3,6 +3,7 @@
   gsap.registerPlugin(ScrollTrigger, SplitText);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(pointer: fine)').matches;
+  // Lightweight DOM query helpers returning single element or spread NodeList array
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const GL = () => window.LUMEN && window.LUMEN.S;
