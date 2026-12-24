@@ -389,6 +389,7 @@
 
   /* =================== MOTION =================== */
   const init = () => {
+    // Reduced-motion path skips all GSAP timelines and reveals final text/counter values immediately
     if (reduce) {
       $$('[data-hero-fade]').forEach((e) => e.style.opacity = 1);
       $$('[data-count]').forEach((el) => el.textContent = (+el.dataset.count).toLocaleString('en-US', { maximumFractionDigits: +(el.dataset.dec || 0) }));
