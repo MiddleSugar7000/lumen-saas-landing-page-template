@@ -525,6 +525,7 @@
       scrollTrigger: { trigger: card, start: 'top 75%' } }));
 
     /* CTA headline grows slightly as the core rises */
+    // Scrubbed scale-up (0.92 -> 1.0) pairs with the rising 3D core behind the final CTA
     gsap.fromTo('.cta h2', { scale: 0.92 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '.cta', start: 'top bottom', end: 'top 20%', scrub: true } });
 
     /* Footer wordmark rises */
