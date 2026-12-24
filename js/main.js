@@ -206,6 +206,7 @@
       stack = stack.map((v, i) => v + Math.max(4, s.base * 0.5 + s.amp * (0.6 + 0.4 * Math.sin(i / N * Math.PI * 2 + s.ph)) * (0.55 + 0.45 * Math.sin(i / N * Math.PI)) + Math.random() * 5));
       layers.push({ s, k, top: stack.slice(), bot: prev });
     });
+    // Add 8% vertical headroom above peak stacked traffic value so strokes never clip
     const max = Math.max(...stack) * 1.08;
     const y = (v) => H - v / max * H, x = (i) => i / (N - 1) * W;
     layers.reverse().forEach(({ s, k, top, bot }) => {
