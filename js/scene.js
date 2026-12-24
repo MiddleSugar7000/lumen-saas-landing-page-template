@@ -7,6 +7,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
 const canvas = document.getElementById('gl');
+// Motion preference and responsive mobile viewport threshold (<900px)
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const isMobile = () => innerWidth < 900;
 
