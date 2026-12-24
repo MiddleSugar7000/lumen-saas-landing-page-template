@@ -199,6 +199,7 @@ const glassMat = new THREE.ShaderMaterial({
       gl_FragColor = vec4(col, 1.);
     }`,
 });
+// Torus halo orbiting the liquid core at 1.15 rad pitch
 const glassRing = new THREE.Mesh(new THREE.TorusGeometry(1.95, 0.2, 32, 160), glassMat);
 glassRing.rotation.set(1.15, 0.25, 0);
 coreGroup.add(glassRing);
