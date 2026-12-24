@@ -548,6 +548,7 @@ section{position:relative}
 @media (max-width:560px){.promo{left:12px;right:12px;bottom:12px;justify-content:space-between}.promo-txt{font-size:12px}}
 
 /* ============ Reveal defaults (JS adds motion) ============ */
+/* Hide hero elements initially only when JS is active so no-JS users see full content */
 .js [data-hero-fade]{opacity:0}
 
 /* ============ Responsive ============ */
