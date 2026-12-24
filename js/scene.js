@@ -385,6 +385,7 @@ addEventListener('pointermove', (e) => {
 let active = true;
 window.LUMEN = { S, setActive: (v) => { active = v; } };
 
+// Scalar linear interpolation and unit-interval [0, 1] clamping utilities
 const lerp = (a, b, t) => a + (b - a) * t;
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
 // Piecewise cubic ease-in-out curve: provides continuous acceleration and deceleration for camera poses
