@@ -424,6 +424,7 @@ section{position:relative}
 /* fill-box origin centers SVG keyframe pulse rings on each regional hub dot */
 .mapv .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+/* OpenTelemetry trace waterfall card positioned via --l offset and --w span vars */
 .obsv{padding:28px;display:grid;gap:12px;align-content:center}
 .trace{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:center;font-size:12.5px;color:var(--fg-60)}
 .trace u{display:block;height:18px;border-radius:5px;text-decoration:none;margin-left:var(--l);width:var(--w);
