@@ -450,6 +450,7 @@ section{position:relative}
 .quote footer{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:13px}
 .quote img{width:38px;height:38px;border-radius:50%;object-fit:cover}
 .quote footer span{display:block;color:var(--fg-50);font-size:12.5px}
+/* Featured testimonial cards receive subtle ember corner glow and elevated typography */
 .quote.big{background:radial-gradient(120% 90% at 0% 0%,rgb(255 106 43/.14),transparent 55%),var(--bg-2);border-color:rgb(255 140 80/.22)}
 .quote.big p{font-size:19px;letter-spacing:-.015em;line-height:1.45}
 
