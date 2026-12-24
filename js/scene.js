@@ -344,6 +344,7 @@ const points = new THREE.Points(pGeo, pMat);
 points.frustumCulled = false;
 world.add(points);
 
+// Internal ember sphere scaled dynamically by cur.heat to drive UnrealBloomPass glow
 // Ember core light, visible inside the glass, feeds the bloom
 const emberCore = new THREE.Mesh(new THREE.SphereGeometry(0.2, 24, 24), new THREE.MeshBasicMaterial({ color: new THREE.Color('#ff7a3a').multiplyScalar(0) }));
 coreGroup.add(emberCore);
