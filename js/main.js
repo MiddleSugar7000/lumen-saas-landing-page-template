@@ -419,6 +419,7 @@
     window.LUMEN ? startIntro() : addEventListener('lumen:ready', startIntro, { once: true });
 
     /* Hero content parallax out */
+    // Scrub hero copy and telemetry strip upward while fading out on scroll
     gsap.to('.hero-copy', { yPercent: -18, opacity: 0.0, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom 15%', scrub: true } });
     gsap.to('.telemetry', { y: -40, opacity: 0, ease: 'none', scrollTrigger: { trigger: '.hero', start: '55% top', end: 'bottom top', scrub: true } });
 
