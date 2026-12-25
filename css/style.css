@@ -120,6 +120,7 @@ section{position:relative}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.03em}
 .brand-mark{width:26px;height:26px}
 .nav-links{display:flex;gap:4px}
+/* Navigation link pill hover states with 200ms color and subtle surface fade */
 .nav-links a{padding:8px 14px;border-radius:10px;font-size:14px;color:var(--fg-60);transition:color .2s,background .2s}
 .nav-links a:hover{color:var(--fg);background:rgb(255 255 255/.05)}
 .nav-cta{display:flex;align-items:center;gap:6px}
