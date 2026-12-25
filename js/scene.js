@@ -462,6 +462,7 @@ function frame() {
 
   // the core hides inside the globe, then gives way to the fabric
   const m = cur.morph;
+  // Shrink liquid core inside the globe (morph 0->1) and collapse before fabric stage (morph 1->2)
   const coreScale = m < 1 ? lerp(1, 0.62, ease(clamp01(m))) : lerp(0.62, 0.0001, ease(clamp01(m - 1)));
   coreGroup.scale.setScalar(Math.max(coreScale, 0.0001));
   coreGroup.visible = coreScale > 0.01;
