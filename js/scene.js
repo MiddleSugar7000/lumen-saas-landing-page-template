@@ -422,6 +422,7 @@ const cur = { x: 0, y: 0, s: 1, ry: 0, morph: 0, camY: 0, heat: 0 };
 
 function frame() {
   requestAnimationFrame(frame);
+  // Cap frame delta at 50ms and early-exit when no [data-gl] section is visible
   const dt = Math.min(clock.getDelta(), 0.05);
   if (!active) return;
   t += reduce ? dt * 0.15 : dt;
