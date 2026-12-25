@@ -272,7 +272,8 @@
       ['Switching was literally a base URL change. Our OpenAI client code did not notice.', 'Diego Castro', 'Engineer, parallel', '1472099645785-5658abf4ff4e'],
       ['Finally a bill I can explain to finance. Per token, per project, per region.', 'Mei Tanaka', 'COO, Vesper AI', '1517841905240-472988babdf9'],
     ];
-    const card = ([p, n, r, img, big]) => `<figure class="quote${big ? ' big' : ''}"><p>${p}</p><footer><img src="https://images.unsplash.com/photo-${img}?w=80&h=80&fit=crop&crop=faces" alt="" loading="lazy"><div>${n}<span>${r}</span></div></footer></figure>`;
+    // Render individual testimonial figure with lazy-loaded portrait avatar
+  const card = ([p, n, r, img, big]) => `<figure class="quote${big ? ' big' : ''}"><p>${p}</p><footer><img src="https://images.unsplash.com/photo-${img}?w=80&h=80&fit=crop&crop=faces" alt="" loading="lazy"><div>${n}<span>${r}</span></div></footer></figure>`;
     const cols = $('#cols');
     [[0, 3, 6], [1, 4, 7], [2, 5, 8]].forEach((idx, c) => {
       const items = idx.map((i) => card(Q[i])).join('');
