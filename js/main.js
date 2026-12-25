@@ -489,6 +489,7 @@
       gsap.to(o, { v: end, duration: 2.2, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' },
         onUpdate: () => el.textContent = o.v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) });
     });
+    // Animate monthly spend guard readout from $0 to $6,412 on scroll entry
     const so = { v: 0 };
     gsap.to(so, { v: 6412, duration: 2.4, ease: 'power3.out', scrollTrigger: { trigger: spend, start: 'top 90%' }, onUpdate: () => spend.textContent = '$' + Math.round(so.v).toLocaleString('en-US') });
 
