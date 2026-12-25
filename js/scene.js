@@ -491,6 +491,7 @@ function frame() {
   pUniforms.uSwirl.value = 1 + h * 2;
   pUniforms.uAlpha.value = intro * lerp(1, 1.25, mi);
 
+  // Subtle camera micro-parallax always oriented toward world origin
   camera.position.x = mouse.sx * 0.25;
   camera.position.y = -mouse.sy * 0.18;
   camera.lookAt(0, 0, 0);
