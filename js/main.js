@@ -546,5 +546,6 @@
     addEventListener('load', () => ScrollTrigger.refresh());
   };
 
+  // Defer SplitText measurements and GSAP timelines until web fonts finish loading
   document.fonts.ready.then(init);
 })();
