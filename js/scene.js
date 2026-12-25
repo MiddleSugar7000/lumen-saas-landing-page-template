@@ -377,6 +377,7 @@ const S = {
   cta: 0,       // 0..1 final CTA arrival
   intro: reduce ? 1 : 0,
 };
+// Normalized pointer position (x/y), damped position (sx/sy), and decaying velocity scalar
 const mouse = { x: 0, y: 0, sx: 0, sy: 0, vel: 0 };
 addEventListener('pointermove', (e) => {
   const nx = (e.clientX / innerWidth) * 2 - 1, ny = (e.clientY / innerHeight) * 2 - 1;
