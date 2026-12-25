@@ -470,6 +470,7 @@
     gsap.from('.statement-foot', { opacity: 0, y: 20, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '.statement-foot', start: 'top 90%' } });
 
     /* Section headings: line mask rise */
+    // Split [data-split] headings into auto-remeasuring masked lines on viewport entry
     $$('[data-split]').forEach((el) => SplitText.create(el, {
       type: 'lines', mask: 'lines', autoSplit: true,
       onSplit(self) {
