@@ -218,6 +218,7 @@ section{position:relative}
 .rail-bar{width:160px;height:2px;border-radius:2px;background:var(--line-2);overflow:hidden}
 .rail-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transform-origin:left;transform:scaleX(0)}
 .hud{position:absolute;right:var(--gutter);top:50%;translate:0 -50%;width:min(42vw,560px);height:min(70vh,560px);pointer-events:none}
+/* Floating 3D stage telemetry tags animated dynamically by showStage() */
 .hud .tag{position:absolute;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;font-size:12.5px;color:var(--fg-80);
   background:rgb(10 12 16/.55);border:1px solid var(--line-2);opacity:0;white-space:nowrap}
 .hud .tag b{font-weight:500;color:var(--fg)}
