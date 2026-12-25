@@ -216,6 +216,7 @@ section{position:relative}
 .stage .stat span{color:var(--fg-50);font-size:14px}
 .rail{position:absolute;left:var(--gutter);bottom:48px;display:flex;align-items:center;gap:16px;font-size:13px;color:var(--fg-50);font-variant-numeric:tabular-nums}
 .rail-bar{width:160px;height:2px;border-radius:2px;background:var(--line-2);overflow:hidden}
+/* Left-anchored scaleX progress fill driven by pinned morph ScrollTrigger */
 .rail-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));transform-origin:left;transform:scaleX(0)}
 .hud{position:absolute;right:var(--gutter);top:50%;translate:0 -50%;width:min(42vw,560px);height:min(70vh,560px);pointer-events:none}
 /* Floating 3D stage telemetry tags animated dynamically by showStage() */
