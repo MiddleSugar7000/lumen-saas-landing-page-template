@@ -415,6 +415,7 @@ function resize() {
 addEventListener('resize', resize);
 resize();
 
+// Frame-delta clock and accumulated animation time scalar
 const clock = new THREE.Clock();
 let t = 0;
 const cur = { x: 0, y: 0, s: 1, ry: 0, morph: 0, camY: 0, heat: 0 };
