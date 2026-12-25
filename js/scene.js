@@ -340,6 +340,7 @@ const pMat = new THREE.ShaderMaterial({
       gl_FragColor = vec4(col, a * vA * uAlpha * .85);
     }`,
 });
+// Disable frustum culling so morphing GPU particle bounds never pop off-screen prematurely
 const points = new THREE.Points(pGeo, pMat);
 points.frustumCulled = false;
 world.add(points);
