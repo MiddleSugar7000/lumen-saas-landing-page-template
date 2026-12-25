@@ -496,6 +496,7 @@ function frame() {
   camera.position.y = -mouse.sy * 0.18;
   camera.lookAt(0, 0, 0);
 
+  // Boost bloom intensity smoothly near final CTA; bypass composer if adapt() sheds bloom
   bloom.strength = lerp(0.48, 0.62, c);
   if (useBloom) composer.render(); else renderer.render(scene, camera);
   adapt(dt);
