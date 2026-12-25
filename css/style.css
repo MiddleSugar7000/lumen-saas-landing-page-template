@@ -157,6 +157,7 @@ section{position:relative}
 .stars svg{width:13px;height:13px}
 .proof strong{color:var(--fg);font-weight:500}
 
+/* Four-column glassmorphic telemetry strip anchored below hero CTAs */
 .telemetry{position:relative;z-index:2;background:rgb(10 12 16/.78)!important;margin-top:clamp(44px,7vh,96px);display:grid;grid-template-columns:repeat(4,1fr);
   border:1px solid var(--line);border-radius:var(--r-lg);background:rgb(10 12 16/.45);
   }
